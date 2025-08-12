@@ -19,6 +19,10 @@ The dedicated supervisor portal facilitates the following functions:
 - **Integrated Payment Processing:**  
   Leverage Razorpay integration for secure and efficient online transactions.
 
+
+
+
+
 ## For STUDENTS
 
 The student interface is designed to deliver a seamless and intuitive experience:
